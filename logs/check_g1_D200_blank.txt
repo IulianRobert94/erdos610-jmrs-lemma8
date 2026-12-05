@@ -1,0 +1,2 @@
+{'n': 301, 'q': 71, 'L': 3.0, 'steps': 450, 'cap': 450, 'depth': 450, 'maxdepth': 450, 'terminated': False, 'root': ('Z', 0), 'first_centres': 'aaaaaaaaaaaaaaaaaaavavavavavav', 'first_kinds': 'ZZZZZZZZZZZZZZZZZZZZBBBBBBBBBB', 'other_centres': 0}
+{'n': 301, 'q': 71, 'L': 3.0, 'steps': 450, 'cap': 450, 'depth': 450, 'maxdepth': 450, 'terminated': False, 'root': ('Z', 0), 'first_centres': 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'first_kinds': 'ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ', 'other_centres': 0}

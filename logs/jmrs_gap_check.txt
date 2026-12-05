@@ -1,0 +1,4 @@
+{'eps': 0.5, 'Delta': 2000, 'q': 394, 'k': 2, 'L': 6.687, 'prob_outcome': 4.107822009407375e-11, 'Z_v_holds': True, 'sigma_u': 1, 'colour1_in_Lv_u': False, 'old_colouring_of_N_v_in_product_of_lists': False}
+{'eps': 0.5, 'Delta': 20000, 'q': 3029, 'k': 3, 'L': 11.892, 'prob_outcome': 3.9154966568178965e-18, 'Z_v_holds': True, 'sigma_u': 1, 'colour1_in_Lv_u': False, 'old_colouring_of_N_v_in_product_of_lists': False}
+{'eps': 0.1, 'Delta': 20000, 'q': 2221, 'k': 2, 'L': 1.641, 'prob_outcome': 4.102265660144527e-14, 'Z_v_holds': True, 'sigma_u': 1, 'colour1_in_Lv_u': False, 'old_colouring_of_N_v_in_product_of_lists': False}
+{'eps': 0.9, 'Delta': 5000, 'q': 1115, 'k': 6, 'L': 46.189, 'prob_outcome': 4.15610435050758e-25, 'Z_v_holds': True, 'sigma_u': 1, 'colour1_in_Lv_u': False, 'old_colouring_of_N_v_in_product_of_lists': False}

@@ -1,0 +1,2 @@
+G1/jmrs eps=0.90 D=400 n=601 q=126 L=3.00 root=('Z', 0) steps=1204 (cap 1204; 2n=1202) returned=False stack depth=1204 steps with (M) failing=1192 max #out-of-list=196 mid-run: B_v B_a B_v B_a B_v B_a counts=[('B_a', 597), ('B_v', 595), ('Z_a', 11), ('Z_v', 1)]
+G1/jmrs eps=0.90 D=400 n=601 q=126 L=3.00 root=('Z', 0) steps=1204 (cap 1204; 2n=1202) returned=False stack depth=1204 steps with (M) failing=1148 max #out-of-list=194 mid-run: B_v B_a B_v B_a B_v B_a counts=[('B_a', 574), ('B_v', 573), ('Z_a', 56), ('Z_v', 1)]

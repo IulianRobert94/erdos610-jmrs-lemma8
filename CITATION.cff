@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite Iulian Robert Andrei for this note. Claude (Anthropic) assisted with the analysis, the proofs and the programs."
+title: "A counterexample to Lemma 8 of Joret-Micek-Reed-Smid, and what it means for Erdős Problem #610"
+authors:
+  - family-names: "Andrei"
+    given-names: "Iulian Robert"
+    affiliation: "Independent researcher, Bucharest, Romania"
+    website: "https://github.com/IulianRobert94"
+repository-code: "https://github.com/IulianRobert94/erdos610-jmrs-lemma8"
+version: "1.0.0"
+date-released: "2026-12-05"
