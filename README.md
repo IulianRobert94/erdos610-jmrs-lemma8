@@ -44,6 +44,12 @@ comment on that thread says the authors had been contacted. The counterexample b
 it shows that the probability bound of Lemma 8 itself fails, not only its proof. We think Theorem 1 may well
 be true. The aim of this note is to make the status of the proof precise.
 
+An earlier public audit concluded that the reduction to Molloy's proof is valid
+([firesh/jmrs-clique-chromatic-audit](https://github.com/firesh/jmrs-clique-chromatic-audit), 18 Sep 2026).
+Its proof of the reconstruction step (Lemma 4.1(ii) of its `notes/audit-note.md`) states that the old
+colouring σ_{i−1}|N(v) is an assignment from the lists L^v_u. That is exactly the property discussed in
+Remark 3 below, and it fails in the runs of Theorem 2.
+
 ## 1. Setup (as in [JMRS], Section 2)
 
 * **Colours.** Fix ε > 0. Put q = ⌊(1+ε)Δ/ln Δ⌋ and C = {1, …, q}. Colour 0 is called *Blank*.
